@@ -11,4 +11,9 @@
     <PackageReference Include="NSwag.AspNetCore" Version="14.7.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ABCPharmacy.Infrastructure\ABCPharmacy.Infrastructure.csproj" />
+    <ProjectReference Include="..\ABCPharmacy.Application\ABCPharmacy.Application.csproj" />
+  </ItemGroup>
+
 </Project>
