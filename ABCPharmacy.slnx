@@ -1,7 +1,9 @@
 <Solution>
   <Project Path="ABCPharmacy.Api.Tests/ABCPharmacy.Api.Tests.csproj" />
   <Project Path="ABCPharmacy.Api/ABCPharmacy.Api.csproj" />
+  <Project Path="ABCPharmacy.Application.Tests/ABCPharmacy.Application.Tests.csproj" />
   <Project Path="ABCPharmacy.Application/ABCPharmacy.Application.csproj" />
   <Project Path="ABCPharmacy.Domain/ABCPharmacy.Domain.csproj" />
+  <Project Path="ABCPharmacy.Infrastructure.Tests/ABCPharmacy.Infrastructure.Tests.csproj" />
   <Project Path="ABCPharmacy.Infrastructure/ABCPharmacy.Infrastructure.csproj" />
 </Solution>

@@ -78,7 +78,8 @@ namespace ABCPharmacy.Application.Services
                 FullName = m.Name,
                 Brand = m.Brand,
                 Price = m.Price,
-                ExpiryDate = m.ExpiryDate
+                ExpiryDate = m.ExpiryDate,
+                Quantity = m.Quantity,
             }).ToList();
         }
 

@@ -1,1 +1,33 @@
-<p>sale-form works!</p>
+<h2>Record Sale</h2>
+
+<form [formGroup]="saleForm" (ngSubmit)="onSubmit()">
+
+    <select formControlName="medicineId">
+
+        <option value="">
+            Select Medicine
+        </option>
+
+        <option
+            *ngFor="let medicine of medicines"
+            [value]="medicine.id">
+
+            {{ medicine.fullName }}
+
+        </option>
+
+    </select>
+
+    <br><br>
+
+    <input
+        type="number"
+        formControlName="quantitySold">
+
+    <br><br>
+
+    <button type="submit" [disabled]="saleForm.invalid">
+        Record Sale
+    </button>
+
+</form>

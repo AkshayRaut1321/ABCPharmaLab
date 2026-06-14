@@ -5,5 +5,12 @@
     "QuantitySold": 1,
     "UnitPrice": 10,
     "SaleDate": "2026-06-14T14:27:49.6615015Z"
+  },
+  {
+    "Id": "0611248b-645b-470f-bedb-c92f0f257242",
+    "MedicineId": "cb22b969-9436-455d-90a3-8ee57aeaad77",
+    "QuantitySold": 1,
+    "UnitPrice": 10,
+    "SaleDate": "2026-06-14T16:43:39.1180215Z"
   }
 ]

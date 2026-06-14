@@ -4,8 +4,26 @@
     "Name": "Ceflod-D",
     "Notes": "to be filled later",
     "ExpiryDate": "2026-06-16T14:05:00.055Z",
-    "Quantity": 9,
+    "Quantity": 8,
     "Price": 10,
     "Brand": "ABCPharma"
+  },
+  {
+    "Id": "f5581ce6-e809-4609-b354-ea192b48f275",
+    "Name": "Soframycine",
+    "Notes": "test",
+    "ExpiryDate": "2026-06-15T00:00:00",
+    "Quantity": 11,
+    "Price": 100,
+    "Brand": "Cipladine"
+  },
+  {
+    "Id": "d4f02537-05b0-4caf-9e75-b044569cf07d",
+    "Name": "Test",
+    "Notes": "asd",
+    "ExpiryDate": "2026-07-16T00:00:00",
+    "Quantity": 115,
+    "Price": 134,
+    "Brand": "asd"
   }
 ]

@@ -1,1 +1,20 @@
 <p>medicine-list works!</p>
+
+<div class="mb-3">
+  <input
+    type="text"
+    [(ngModel)]="searchText"
+    (input)="onSearch()"
+    placeholder="Search medicine name" />
+</div>
+<div
+  class="ag-theme-alpine"
+  style="width:100%;height:500px;">
+  <ag-grid-angular
+      style="width:100%;height:100%;"
+      [rowData]="medicines"
+      [columnDefs]="columnDefs"
+      [rowClassRules]="rowClassRules"
+      (gridReady)="onGridReady($event)">
+  </ag-grid-angular>
+</div>
