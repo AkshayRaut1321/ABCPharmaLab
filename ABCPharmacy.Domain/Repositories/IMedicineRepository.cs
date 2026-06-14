@@ -9,10 +9,10 @@ namespace ABCPharmacy.Domain.Repositories
 
         Task<Medicine?> GetByIdAsync(Guid id);
 
-        Task<Medicine?> GetByNameAsync(string fullName);
-
         Task AddAsync(Medicine medicine);
 
         Task UpdateAsync(Medicine medicine);
+
+        Task<Medicine?> GetByNameAsync(string fullName);
     }
 }

@@ -1,11 +1,11 @@
 namespace ABCPharmacy.Domain.Entities
 {
     //This sale is like sale order of multiple medicines. It will have a list of medicines and their quantities and prices.
-    public class Sale
+    public class  Sale
     {
         public Guid Id { get; set; }
 
-        public int MedicineId { get; set; }
+        public Guid MedicineId { get; set; }
 
         public int QuantitySold { get; set; }
 

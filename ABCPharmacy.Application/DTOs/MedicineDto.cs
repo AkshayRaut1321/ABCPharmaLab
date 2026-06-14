@@ -13,4 +13,6 @@ public class MedicineDto
     public decimal Price { get; set; }
 
     public string Brand { get; set; } = string.Empty;
+
+    public string Notes { get; set; }
 }
